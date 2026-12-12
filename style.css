@@ -2868,6 +2868,12 @@ section>* {
     text-decoration: underline;
 }
 
+.header-cintillo-container .cintillo-item svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
 .cintillo-item:hover {
     opacity: 0.9;
 }
